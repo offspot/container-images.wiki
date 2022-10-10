@@ -14,5 +14,14 @@
 | [Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)                    | ARMv6 | 1GHz, single-core CPU                                               | 802.11 b/g/n wireless LAN |
 | [Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/)                | ARMv8 | 1GHz quad-core 64-bit Arm Cortex-A53 CPU                            | 2.4GHz 802.11 b/g/n wireless LAN |
 
+## In a nutshell
+
+- `ARMv6`: Pi `Zero`, `1`
+- `ARMv7`: Pi `2`
+- `ARMv8`: >= `3`, `Zero 2W`
+- WiFi: >= `3`
+- WiFi `n`: `Pico`, `Zero W`, `Zero 2 W`, >= `3`
+- WiFi `ac`: >= `3`
+
 
 https://en.wikipedia.org/wiki/Raspberry_Pi#Model_comparison
