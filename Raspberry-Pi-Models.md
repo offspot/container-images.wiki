@@ -15,9 +15,9 @@
 
 ## In a nutshell
 
-- `ARMv6`: Pi `Zero`, `1`
-- `ARMv7`: Pi `2`
-- `ARMv8`: >= `3`, `Zero 2W`
+- `ARMv6` (32b): Pi `Zero`, `1`
+- `ARMv7` (32b): Pi `2`
+- `ARMv8` (64b): >= `3`, `Zero 2W`
 - WiFi: >= `3`
 - WiFi `n`: `Zero W`, `Zero 2 W`, >= `3`
 - WiFi `ac`: >= `3`
