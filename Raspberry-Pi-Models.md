@@ -34,5 +34,7 @@
 - **Raspbian** `armhf` means `ARMv6 + VFPv2` while **Debian** `armhf` means `ARMv7`.
 - [base-image](https://github.com/offspot/base-image) is pi-gen based and thus raspbian meaning its core packages are `armhf` (`armv6`, upward compatible)
 
-https://en.wikipedia.org/wiki/Raspberry_Pi#Model_comparison
-https://eloydegen.com/blog/posts/arm-linux-distribtions/
+## References
+
+- https://en.wikipedia.org/wiki/Raspberry_Pi#Model_comparison
+- https://eloydegen.com/blog/posts/arm-linux-distribtions/
