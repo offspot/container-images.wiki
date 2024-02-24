@@ -9,6 +9,7 @@
 | [3B+](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)               | 2018  | 1G       | ARMv8 | Broadcom BCM2837B0, Cortex-A53 (ARMv8) 64-bit SoC @ 1.4GHz          | 2.4GHz and 5GHz IEEE 802.11.b/g/n/ac wireless LAN              |
 | [pi4-B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/)   | 2019  | 1/2/4/8G | ARMv8 | Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz | 2.4 GHz and 5.0 GHz IEEE 802.11ac wireless                     |
 | [pi400](https://www.raspberrypi.com/products/raspberry-pi-400/specifications/)         | 2020  | 4G       | ARMv8 | Broadcom BCM2711 quad-core Cortex-A72 (ARM v8) 64-bit SoC @ 1.8GHz  | Dual-band (2.4GHz and 5.0GHz) IEEE 802.11b/g/n/ac wireless LAN |
+| [pi5](https://www.raspberrypi.com/products/raspberry-pi-5/)                            | 2023  | 4/8G     | ARMv8 | Broadcom BCM2712 quad-core Cortex-A76 (ARM v8) 64-bit SoC @ 1.8GHz  | Dual-band 802.11ac Wi-Fi                                       |
 | [Zero](https://www.raspberrypi.com/products/raspberry-pi-zero/)                        | 2015  | 512MB    | ARMv6 | 1GHz single-core CPU                                                | -                                                              |
 | [Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)                    | 2017  | 512MB    | ARMv6 | 1GHz, single-core CPU                                               | 802.11 b/g/n wireless LAN                                      |
 | [Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/)                | 2021  | 512MB    | ARMv8 | 1GHz quad-core 64-bit Arm Cortex-A53 CPU                            | 2.4GHz 802.11 b/g/n wireless LAN                               |
@@ -24,7 +25,7 @@
 - `256M`: `1A`, `1B`
 - `512M`: `1A+`, `1B/B+`, `3A+`, `Zero/W/WH`
 - `1G`: `2B`, `3B`, `3B+`, `4B`
-- `4G+`: `4B*`, `400`
+- `4G+`: `4B*`, `400`, `5`
 
 ## ⚠️ Important
 
